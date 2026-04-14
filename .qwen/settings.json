@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(copy *)",
+      "Bash(npm run *)",
+      "Bash(npm uninstall *)",
+      "Bash(powershell *)"
+    ]
+  },
+  "$version": 3
+}
